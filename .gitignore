@@ -1,0 +1,14 @@
+# Almacenar el bytecode compilado de los módulos importados
+__pycache__/
+
+# Almacenar copias de seguridad de puntos de control locales
+.ipynb_checkpoints/
+
+# Crear entornos virtuales
+.venv/
+
+# Generar metadatos
+.DS_Store
+
+# Almacena variables de entorno
+.env
